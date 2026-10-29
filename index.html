@@ -1,13 +1,4 @@
 <!DOCTYPE html>
-<script type="application/json" id="cowork-artifact-meta">
-{
-  "name": "Leighann 8 Week Program",
-  "schemaVersion": 1,
-  "description": "Leighann's 8-week hypertrophy + cardio program as a mobile web app: Day 1–5 workouts with linked machine media, week selector with linear-load guidance, load logging, rest timers, cardio interval protocols, and machine library. Built from the Arsenal Strength / Booty Builder equipment at Carbon Performance, Charlotte NC.",
-  "mcpTools": [],
-  "mcpServerNames": []
-}
-</script>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -298,18 +289,18 @@ const WEEKS = [
 const DAYS = [
  {id:"d1", short:"Lower A", label:"Quads", color:"var(--green)",
   title:"Day 1 · Lower A — Quad-Dominant",
-  time:"60 min · ~40 lift + 20 cardio · keep rests honest to fit the conditioning",
-  warm:"Warm-up (~5 min): easy bike/elliptical + leg swings, 10 bodyweight squats, then the ATG split-squat isometric holds (see exercise 2) and 1–2 empty-bar ramp sets on the Slant Board Squat.",
+  time:"60 min · ~40 lift + KBS + 20 cardio · keep rests honest",
+  warm:"Warm-up (~5 min): easy bike/elliptical + leg swings, 10 bodyweight squats, then the ATG split-squat isometric holds (see exercise 2) and 1–2 light ramp sets on the Power Squat.",
   cardio:"20 min intervals after lifting — NON-NEGOTIABLE this cycle; the lifting was leaned specifically to fit it. See Cardio tab.",
   ex:[
-   {k:"slantsq", n:"Slant Board Back Squat", link:"Slant Board Squat", m:"Quads / Glutes", s:"4×8", t:"3-1-1", r:150,
-    note:"New primary quad builder (replaces the hack squat, which stays in the Videos tab as a substitute). Heels elevated on the slant board, high-bar grip, torso stays tall — let the KNEES TRAVEL FORWARD over the toes and sit to full depth, brief pause, drive up. Pairs with the ATG split squats: same knees-over-toes philosophy, loaded both-legs. START NOTABLY LIGHTER than your hack squat numbers — the slant shifts the load hard onto the quads; own full depth before adding weight."},
+   {k:"rogers", n:"Power Squat (Rogers Squat Pro)", link:"Power Squat Pro", m:"Quads / Glutes", s:"4×8", t:"3-1-1", r:150,
+    note:"Primary quad builder — replaces the slant-board squat (which stays in the Videos tab as a substitute). Shoulder pads, upright torso, sit to FULL depth; the guided arc lets you push hard safely. Heels down, mid-width stance. Your Day-5 numbers on this machine carried over below."},
    {k:"splitsq", n:"ATG DB Split Squat", link:"ATG Split Squat", m:"Quads / Hip flexors / Glutes", s:"3×8/leg", t:"3-2-1", r:120,
     note:"Knees-over-toes style (Ben Patrick) — as much for the tight hip flexors as the quads. PREP FIRST: 2×20–30s bodyweight ISOMETRIC HOLDS per side in the deep bottom — rear knee low, back leg reaching long behind you, feel the rear hip flexor open up. Then working sets: DBs at the sides, front heel down, knee traveling as far over the toes as comfortable, 2s PAUSE in the deep bottom (that's the middle number in the tempo), drive up. If form breaks, shorten the RANGE, never the pause — and progress depth week to week before load."},
    {k:"legpress", n:"Leg Press (single-leg)", link:"Leg Press", m:"Quads / Glutes", s:"3×10/leg", t:"2-0-1", r:90,
     note:"Back in the rotation — now SINGLE-LEG when the machine allows (the Arsenal bilateral leg press has a lever per leg; otherwise alternate legs on a standard sled). Low-ish foot placement, knee toward the chest without the hip rolling off the pad, no slammed lockout. Log the weight PER LEG."},
-   {k:"adductorm", n:"Adductor Machine", link:"Adductor Machine", m:"Inner thigh / Adductors", s:"3×15", t:"2-1-1", r:60,
-    note:"The counterpart to all her frontal-plane work — and the most-strained muscle group in tennis, so this is insurance as much as hypertrophy. Set the pads at a comfortable stretch (widen the start position over the weeks), squeeze together with a 1s hold, then control the opening SLOWLY — the eccentric at the stretch is where adductors grow."},
+   {k:"kbs", n:"Russian KB Swings — ascending burnout", link:"Russian KB Swing", m:"Glutes / Hams / Conditioning", s:"3×(20-10-5-5-5)", t:"X", r:120,
+    note:"END-OF-LIFTS BURNOUT before the abs. One cluster = 20 reps (light bell) · rest 20s · heavier bell · 10 reps · rest 20s · heavier again · 5 · rest 10s · 5 · rest 10s · 5 — those last three 5s on the heaviest bell should be VERY challenging. Rest ~2 min, ×3 clusters. RUSSIAN style: hinge, not squat — snap the hips, bell floats to chest height, arms are ropes. Log the three bell weights (e.g. 12/16/20). Pressed for time? Cut to 2 clusters rather than skipping the intervals."},
    {k:"ghdabs", n:"Abs: GHD Sit-ups + GHD Trunk Twists", link:"GHD Sit-up", m:"Abs / obliques", s:"3× (10 + 10/side)", t:"2-0-1", r:60,
     note:"Superset on the GHD, rest 60s between rounds. Sit-ups: add range, then a plate, over the weeks. Twists: arms out, rotate under control. Twist video is in the Videos tab."}
   ]},
@@ -331,19 +322,17 @@ const DAYS = [
  {id:"d3", short:"Lower B", label:"Glutes", color:"var(--green)",
   title:"Day 3 · Lower B — Glute / Hip-Dominant (free weights)",
   time:"60 min · ~40 lift + 20 cardio · fullest day — keep rests honest",
-  warm:"Warm-up (~5 min): easy StairMaster/bike, 15 bodyweight glute bridges, leg swings, then ramp sets on the Standing Hip Thrust and an empty-bar RDL set.",
+  warm:"Warm-up (~5 min): easy StairMaster/bike, 15 bodyweight glute bridges, leg swings, then ramp sets on the Hip Thrust and an empty-bar RDL set.",
   cardio:"20 min intervals after lifting — NON-NEGOTIABLE this cycle; the lifting was leaned specifically to fit it. See Cardio tab.",
   ex:[
-   {k:"standht", n:"Standing Hip Thrust (Booty Builder)", link:"Standing Hip Thrust", m:"Glutes", s:"3×12/side", t:"2-1-1", r:120,
-    note:"Now LEADS the glute day (swapped with the V8, which moved to Day 5 — same one-implement-per-day rule, just traded places). Brace on the pads, drive the working hip to FULL lockout, 1s hard squeeze, control the return. Your Day-5 numbers on this machine carried over below."},
+   {k:"hipthrust", n:"Hip Thrust (Booty Builder V8)", link:"Hip Thrust", m:"Glutes", s:"4×10", t:"2-1-1", r:150,
+    note:"The V8 is back as the glute-day opener (the standing version is retired to the Videos tab). Ribs down, chin tucked, drive to FULL lockout, 1s hard squeeze, control down — heels, not toes. All your V8 history carried over below."},
    {k:"rdl", n:"BB Romanian Deadlift", link:"BB RDL", m:"Hamstrings / Glutes", s:"3×10", t:"3-1-1", r:120,
     note:"Soft knees, push the HIPS back, bar drags close to the legs, stop when the hamstrings scream (mid-shin-ish), squeeze the glutes to stand. Variety option: swap in conventional BB Deadlifts (3×8, heavier) any week — video in the Videos tab."},
-   {k:"lunges", n:"BB Lunges (rotate: forward / reverse / Cossack)", link:"BB Walking Lunge", m:"Glutes / Quads / Adductors", s:"3×8/leg", t:"2-0-1", r:90,
-    note:"ROTATE week to week: forward/walking lunges → REVERSE lunges (knee-friendlier, more glute) → DB Goblet COSSACK SQUATS (3×6/side — wide stance, sit into one hip, other leg long; the tennis frontal-plane work). All three videos are in the Videos tab. Lunge weeks: long-ish stride, slight forward torso, back knee kisses the floor; add a 2–4\" deficit in Wk6–8. Log which variation you ran."},
+   {k:"lunges", dual:{a:"BB rev lunge", b:"Cossack DB/KB"}, n:"Superset: BB Reverse Lunge → Cossack Lunge", link:"BB Reverse Lunge", m:"Glutes / Quads / Adductors", s:"3× (8/leg + 6/leg)", t:"2-0-1", r:120,
+    note:"SUPERSET — no rest inside the pair: 8 BARBELL REVERSE LUNGES per leg (step back, knee kisses the floor, drive through the front heel), then IMMEDIATELY pick up a DB or KB in a goblet hold for 6 COSSACK LUNGES per leg — wide step, sit into one hip, other leg long, heel down. Rest 2 min after the pair, ×3. TWO log boxes below: barbell weight in the first, DB/KB in the second. Videos: the linked name is the reverse lunge; the Cossack has its own entry in the Videos tab."},
    {k:"kickback", n:"Glute Kickback (Matrix)", link:"Glute Kickback", m:"Glutes", s:"3×12/leg", t:"2-1-1", r:75,
-    note:"Moved over from Day 5. Chest on the pad, drive the platform back and UP through the heel to full hip extension, 1s squeeze, control the return — don't let the stack slam."},
-   {k:"backext", n:"Back Extension (Booty Builder)", link:"Back Extension", m:"Glutes / Hams", s:"3×12", t:"2-1-2", r:75,
-    note:"Glute-style finisher: chin tucked, slight spinal round, curl up leading with the glutes, squeeze at the top. Don't crank the low back. Hold a plate at the chest once 12 is easy."},
+    note:"Chest on the pad, drive the platform back and UP through the heel to full hip extension, 1s squeeze, control the return — don't let the stack slam."},
    {k:"d3abs", n:"Abs: Weighted Decline Sit-up + Foot-Elevated Side Bends", link:"Side Bend", m:"Abs / obliques", s:"3× (12 + 10/side)", t:"3-1-1", r:60,
     note:"Sit-ups: control the way DOWN. Then FOOT-ELEVATED SIDE BENDS (replaces the side plank — video linked): bench or box at 18–20\" (standard bench height), top foot up on it with the SOLE ON ITS SIDE, not flat. DB hangs in the loaded hand. The whole point is the STRETCH — lower slowly into the biggest stretch you can control, brief pause, drive back up with the obliques. Each rep, let the loaded arm sink a touch FURTHER than the last — range should grow as the set goes on. Light weight until the end-range feels owned."}
   ]},
@@ -357,29 +346,10 @@ const DAYS = [
     note:"Bar end in the landmine: from the hang, POP the hips to clean it to the shoulder, then leg-drive press — one flowing rep, crisp and fast. End the set when the speed dies; power is the point, never grind it. ALTERNATE weeks with the DB Hang Power Clean to Push Press you ran last cycle (video in the Videos tab) — log whichever you did."},
    {k:"latpd", n:"Lat Pulldown (or Pull-ups)", link:"Lat Pulldown", m:"Lats / Upper back", s:"3×12", t:"3-1-1", r:120,
     note:"Pulldowns are the default here since banded pull-ups live on Day 2 — a different vertical pull each upper day. Elbows DOWN to the hips, slight lean back, bar to the collarbone, 3s return. Feeling strong? Swap in pull-ups any week."},
-   {k:"pupair", n:"Superset: Incline BB Push-up → Australian Pull-up", link:"Incline BB Push-up", m:"Chest / Back / Core", s:"3× (10–15 + 8–12)", t:"3-0-1", r:120,
-    note:"Same bar, same rack, back to back. PUSH-UPS first at your current bar height — keep the progression going: one pin LOWER whenever 15 gets easy. Then move the bar a few pins UP the rack, get under it, and row your chest to the bar for AUSTRALIAN PULL-UPS (video in the Videos tab) — body one rigid line, heels on the floor. Their progression runs the same direction over time: a lower (more horizontal) bar = harder. Rest 2 min after the pair."},
    {k:"cablerow", n:"Seated Cable Row (single-arm or close-grip)", link:"Seated Cable Row", m:"Mid-back / Lats", s:"3×10", t:"2-1-1", r:90,
     note:"A VARIATION of the old standard row — pick a different handle: SINGLE-ARM (10/arm, big stretch at the front, slight reach-and-rotate allowed) or close neutral-grip V-handle. Tall chest, elbows back, pause and pinch, no torso rocking. Old cable-row numbers show below as your reference."},
    {k:"d4abs", n:"Abs: Landmine Trunk Twists + Glider Body Saw", link:"Landmine Twist", m:"Obliques / deep core", s:"3× (8/side + 10)", t:"2-0-2", r:60,
     note:"Landmine standing trunk twists (the video you sent): bar at chest height, arms long-ish, sweep the bar in a controlled arc rotating the TORSO, hips mostly square. Then straight down to forearms on the GLIDERS for body saws: rigid hollow position, saw back only as far as you can keep the ribs down, pull back with the abs (video in the Videos tab). Rest 60s, ×3."}
-  ]},
- {id:"d5", short:"Lower C", label:"Long · Sat", color:"var(--purple)",
-  title:"Day 5 · Lower C — Full Lower (Long day)",
-  time:"~90 min · ~55–60 lift + KBS + ~15 easy cardio",
-  warm:"Warm-up (6–8 min): easy cardio, dynamic hips, 15 bodyweight squats, ramp sets on the Pendulum Squat. Highest-volume day — take the full warm-up.",
-  cardio:"~15 min easy Zone 2 after lifting (recovery, not a second workout).",
-  ex:[
-   {k:"pendulum", n:"Pendulum Squat", link:"Pendulum Squat", m:"Quads / Glutes", s:"4×8", t:"3-1-1", r:150,
-    note:"Big opener. Controlled depth, heels down. Swap with Hack Squat some weeks for variety."},
-   {k:"rogers", n:"Power Squat (Rogers Squat Pro)", link:"Power Squat Pro", m:"Quads / Glutes", s:"4×10", t:"2-0-1", r:120,
-    note:"New machine — shoulder pads, upright torso, sit into full depth; the guided arc lets you push hard safely. Heels down, mid-width stance. Do a light feel-out set first and log your settings — they'll carry to every session."},
-   {k:"hipthrust", n:"Hip Thrust (Booty Builder V8)", link:"Hip Thrust", m:"Glutes", s:"3×12", t:"2-1-1", r:120,
-    note:"The V8 moved here from Day 3 (the standing version took its old slot). Ribs down, chin tucked, drive to FULL lockout, 1s hard squeeze, control down, heels not toes. Day-3 history on this machine carried over below."},
-   {k:"kbs", n:"Russian KB Swings — ascending burnout", link:"Russian KB Swing", m:"Glutes / Hams / Conditioning", s:"3×(20-10-5-5-5)", t:"X", r:120,
-    note:"END-OF-LIFTS BURNOUT, muscle endurance with ascending drop sets. One cluster = 20 reps (light bell) · rest 20s · heavier bell · 10 reps · rest 20s · heavier again · 5 reps · rest 10s · 5 · rest 10s · 5 — those last three 5s on the heaviest bell should be VERY challenging. Rest ~2 min, repeat ×3 clusters. RUSSIAN style: hinge, not squat — snap the hips, bell floats to chest height, arms are just ropes, lats pull it back down. Log the three bell weights (e.g. 12/16/20 kg)."},
-   {k:"d5abs", n:"Abs circuit: GHD Sit-ups · GHD Twists · Glider Knee Tucks", link:"GHD Sit-up", m:"Abs (extended)", s:"3× (10 · 10/side · 12)", t:"—", r:60,
-    note:"All three back-to-back, rest 60s, ×3. Knee tucks on the gliders: tall plank, drag both knees to the chest, control the slide back out (video in the Videos tab). Biggest ab day of the week — Saturday has the time for it."}
   ]}
 ];
 
@@ -400,19 +370,19 @@ const MACHCUES = [
 ];
 
 const LIB = [
- ["Slant Board Squat","Quads/Glutes","Heels on the slant, torso tall, knees over toes, full depth."],
+ ["Slant Board Squat","Quads/Glutes","Substitute quad option — heels on the slant, torso tall, knees over toes, full depth."],
  ["Linear Hack Squat","Quads","Substitute quad machine; feet low & shoulder-width, below parallel."],
  ["Pendulum Squat","Quads/Glutes","Deep controlled arc, heels down; feet higher = more glute."],
  ["Leg Press","Quads/Glutes","Single-leg on D1; low foot = quad, knee to chest, hip stays down."],
- ["Adductor Machine","Inner thigh","Pads at a stretch, 1s squeeze, slow controlled opening."],
- ["Power Squat Pro","Quads/Glutes","Rogers machine — shoulder pads, upright, full-depth arc."],
+ ["Adductor Machine","Inner thigh","Optional extra — pads at a stretch, 1s squeeze, slow controlled opening."],
+ ["Power Squat Pro","Quads/Glutes","D1 opener — Rogers machine; shoulder pads, upright, full-depth arc."],
  ["ATG Split Squat","Quads/Hip flexors","KOT style: knee far over toes, rear hip long, 2s bottom pause."],
  ["Belt Squat","Quads/Glutes","Low-back-friendly squat alternative."],
  ["Leg Extension","Quads","Pause at the top, slow negative, high-rep."],
  ["Lying Leg Curl","Hamstrings","Prone leg curl — hips pinned, full ROM, no bounce."],
  ["Seated Calf Raise","Calves","Full stretch + pause at the bottom."],
- ["Hip Thrust","Glutes","Ribs down, full lockout, 1s squeeze."],
- ["Back Extension","Glutes/Hams","Chin tucked, curl up glute-first."],
+ ["Hip Thrust","Glutes","D3 opener on the V8 — ribs down, full lockout, 1s squeeze."],
+ ["Back Extension","Glutes/Hams","Optional extra — chin tucked, curl up glute-first."],
  ["Standing Abductor","Glute medius","Lean slightly forward, knee out & back, pause."],
  ["Glute Bridge","Glutes","Hip-thrust alternative, same cues."],
  ["Converging Chest Press","Chest","FORGEX: handles converge at the top — full stretch, full squeeze."],
@@ -431,10 +401,10 @@ const LIB = [
  ["Lat Pulldown","Lats","Elbows to hips, bar to collarbone."],
  ["BB RDL","Hams/Glutes","Hips back, bar close, stop at hamstring stretch."],
  ["BB Deadlift","Hams/Glutes/Back","RDL alternative — heavier, from the floor."],
- ["BB Walking Lunge","Glutes/Quads","Forward-week lunge; long stride, slight lean; deficit = Wk6–8."],
- ["BB Reverse Lunge","Glutes/Quads","Reverse-week lunge; step back, knee-friendlier, more glute."],
+ ["BB Reverse Lunge","Glutes/Quads","D3 superset part 1: step back, knee kisses floor, front-heel drive."],
+ ["Cossack Squat","Adductors/Glutes","D3 superset part 2: goblet hold, wide step, sit into one hip."],
+ ["BB Walking Lunge","Glutes/Quads","Forward lunge — substitute/variation."],
  ["DB Step-up","Glutes/Quads","Knee-height box, don't push off the floor leg."],
- ["Cossack Squat","Adductors/Glutes","Wide stance, sit into one hip, other leg long, heel down."],
  ["BB Push Press","Shoulders/Full body","Knee dip → leg drive → punch overhead; slow lower."],
  ["DB Clean & Press","Full body","D4 alternate weeks; hips pop DBs to shoulders, leg-drive press."],
  ["Landmine Clean & Press","Full body","Hang → clean to shoulder → leg-drive press, one flowing rep."],
@@ -449,9 +419,9 @@ const LIB = [
  ["Kipping K2E","Abs/Lats","Last cycle's version — kip rhythm; kept as an option."],
  ["Body Saw","Deep core","Forearms on gliders, rigid hollow, saw back & pull in."],
  ["Glider Knee Tuck","Abs","Tall plank on gliders, knees to chest, slow slide back."],
- ["Russian KB Swing","Glutes/Hams","Hinge & hip snap to chest height; arms are ropes."],
+ ["Russian KB Swing","Glutes/Hams","D1 burnout — hinge & hip snap to chest height; arms are ropes."],
  ["Side Bend","Obliques/QL","18–20\" bench, foot sole on its side; chase the stretch, ROM grows per rep."],
- ["Standing Hip Thrust","Glutes","Booty Builder standing single-side hip drive; 1s lockout squeeze."],
+ ["Standing Hip Thrust","Glutes","Alternate to the V8 — standing single-side hip drive; 1s lockout squeeze."],
  ["Glute Kickback","Glutes","Matrix: chest on pad, heel drives back & up, no stack slam."]
 ];
 
@@ -469,7 +439,9 @@ const Store = (()=>{
 
 /* ================= STATE ================= */
 let week = parseInt(Store.get("la.week") || "1", 10);
+if(!(week>=1 && week<=8)) week = 1;
 let day  = Store.get("la.day") || "d1";
+if(!DAYS.some(x=>x.id===day)){ day = "d1"; Store.set("la.day","d1"); }
 let view = "workout";
 
 /* ================= TIMER ================= */
@@ -555,6 +527,26 @@ function setKeyFor(k){ return `la.setx.${k}`; }
   Store.set("la.mig3","1");
 })();
 
+(function migrate4(){
+  if(Store.get("la.mig4")) return;
+  for(let w=1;w<=8;w++){
+    const v=Store.get(keyFor("d3","backext",w));
+    if(v && !Store.get(keyFor("d5","backext",w))) Store.set(keyFor("d5","backext",w), v);
+  }
+  Store.set("la.mig4","1");
+})();
+
+(function migrate5(){
+  if(Store.get("la.mig5")) return;
+  [["d5","d1","rogers"],["d5","d1","kbs"],["d5","d3","hipthrust"]].forEach(([from,to,k])=>{
+    for(let w=1;w<=8;w++){
+      const v=Store.get(keyFor(from,k,w));
+      if(v && !Store.get(keyFor(to,k,w))) Store.set(keyFor(to,k,w), v);
+    }
+  });
+  Store.set("la.mig5","1");
+})();
+
 function saveLog(dId, k, val){ Store.set(keyFor(dId,k,week), val); refreshPrev(dId, k); }
 function saveSettings(k, val){ Store.set(setKeyFor(k), val); }
 
@@ -614,7 +606,7 @@ function deloadHint(dId, k){
 }
 
 function workoutHTML(){
-  const d = DAYS.find(x=>x.id===day);
+  const d = DAYS.find(x=>x.id===day) || DAYS[0];
   const isDeload = week===5;
   const isPink = d.color.includes("blue"); // legacy var --blue maps to pink
   const acc = isPink ? "#F2E3EF" : "#D6FFFA";
@@ -634,6 +626,30 @@ function workoutHTML(){
     const logVal = Store.get(keyFor(d.id,e.k,week)) || "";
     const setVal = Store.get(setKeyFor(e.k)) || "";
     const sets = isDeload ? e.s.replace(/^(\d)/, m=>String(Math.max(1,parseInt(m)-1))) : e.s;
+    let logBlock;
+    if(e.dual){
+      const vB = Store.get(keyFor(d.id,e.k+"b",week)) || "";
+      logBlock = `<div class="loglabel">Week ${week} log — ${e.dual.a} / ${e.dual.b}</div>
+        ${isDeload ? deloadHint(d.id, e.k) + deloadHint(d.id, e.k+"b") : ""}
+        <div class="logrow">
+          <input class="load" inputmode="text" placeholder="${e.dual.a} · e.g. 65×8" value="${esc(logVal)}"
+            onchange="saveLog('${d.id}','${e.k}',this.value)">
+          <input class="load" inputmode="text" placeholder="${e.dual.b} · e.g. 30×6" value="${esc(vB)}"
+            onchange="saveLog('${d.id}','${e.k}b',this.value)">
+        </div>
+        <div class="prev" id="prev-${d.id}-${e.k}">${prevText(d.id,e.k)}</div>
+        <div class="prev" id="prev-${d.id}-${e.k}b">${prevText(d.id,e.k+"b")}</div>`;
+    } else {
+      logBlock = `<div class="loglabel">Week ${week} log</div>
+        ${isDeload ? deloadHint(d.id, e.k) : ""}
+        <div class="logrow">
+          <input class="load" inputmode="text" placeholder="e.g. 95×8" value="${esc(logVal)}"
+            onchange="saveLog('${d.id}','${e.k}',this.value)">
+          <input class="set" placeholder="machine settings (seat 4 · feet low…)" value="${esc(setVal)}"
+            onchange="saveSettings('${e.k}',this.value)">
+        </div>
+        <div class="prev" id="prev-${d.id}-${e.k}">${prevText(d.id,e.k)}</div>`;
+    }
     h += `
     <div class="card" id="card-${d.id}-${i}">
       <div class="accent" style="background:${d.color}"></div>
@@ -647,15 +663,7 @@ function workoutHTML(){
         </div>
         <span class="notestoggle" onclick="document.getElementById('card-${d.id}-${i}').classList.toggle('open')">Coaching notes ▾</span>
         <div class="notes">${esc(e.note)}</div>
-        <div class="loglabel">Week ${week} log</div>
-        ${isDeload ? deloadHint(d.id, e.k) : ""}
-        <div class="logrow">
-          <input class="load" inputmode="text" placeholder="e.g. 95×8" value="${esc(logVal)}"
-            onchange="saveLog('${d.id}','${e.k}',this.value)">
-          <input class="set" placeholder="machine settings (seat 4 · feet low…)" value="${esc(setVal)}"
-            onchange="saveSettings('${e.k}',this.value)">
-        </div>
-        <div class="prev" id="prev-${d.id}-${e.k}">${prevText(d.id,e.k)}</div>
+        ${logBlock}
       </div>
     </div>`;
   });
@@ -670,7 +678,7 @@ function workoutHTML(){
 }
 
 function cardioHTML(){
-  let h = `<div class="banner" style="background:var(--orange)">Cardio Intervals — 20 min after lifting<small>You pick the machine, the program picks the intervals. 2 min easy warm-up → intervals → 1–2 min cool-down. Day 5 = ~15 min easy Zone 2 instead.</small></div>`;
+  let h = `<div class="banner" style="background:var(--orange)">Cardio Intervals — 20 min after lifting<small>You pick the machine, the program picks the intervals. 2 min easy warm-up → intervals → 1–2 min cool-down.</small></div>`;
   h += `<div class="card"><table><tr><th>Wks</th><th>Protocol</th><th>RPE</th></tr>`;
   CARDIO.forEach(c=>{
     const now = c.wks.includes(week);
@@ -698,7 +706,7 @@ function guideHTML(){
   <p><b>Range of motion,</b> especially the deep stretch position, beats heavy half-reps for growth. Real depth, controlled stretch.</p>
   <p><b>Recovery is where growth happens.</b> Protein ≈ 0.7–1 g/lb daily, 7–9 h sleep, and honor the Week-5 deload. Sharp joint pain = back off; muscle burn = the point.</p>
   <p><b>Cardio goes after lifting</b> so it never steals strength, and drops to easy Zone 2 on the deload.</p>
-  <p><b>Order your week</b> so two lower days don't stack back-to-back. Ideal: L · U · L · U · L(long Sat). Running/solidcore slot on off-days or after easy days.</p>
+  <p><b>Order your week</b> so two lower days don't stack back-to-back. Ideal: alternate L · U · L · U. Running/solidcore slot on off-days or after easy days.</p>
   <p><b>Reading the prescription:</b> Tempo 3-1-1 = 3s down · 1s pause · 1s up. Rest chips are tappable timers. Warm-up sets don't count toward the listed sets.</p>
   </div></div>`;
 }
